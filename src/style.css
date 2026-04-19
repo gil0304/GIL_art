@@ -1,0 +1,40 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 24% 22%, rgba(74, 172, 255, 0.18), transparent 24%),
+    radial-gradient(circle at 78% 18%, rgba(255, 186, 97, 0.16), transparent 20%),
+    radial-gradient(circle at 50% 62%, rgba(31, 72, 121, 0.2), transparent 36%),
+    linear-gradient(180deg, #040814 0%, #02040a 100%);
+}
+
+#app {
+  position: relative;
+}
+
+.scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.scene:active {
+  cursor: grabbing;
+}
